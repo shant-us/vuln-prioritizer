@@ -1,0 +1,5 @@
+host,criticality
+192.0.2.10,high
+192.0.2.20,medium
+192.0.2.30,high
+192.0.2.40,low

@@ -1,0 +1,6 @@
+Host,Name,CVE,CVSS v3.0 Base Score
+192.0.2.10,Apache Log4j Remote Code Execution (Log4Shell),CVE-2021-44228,10.0
+192.0.2.20,Microsoft Windows SMBv1 Remote Code Execution (EternalBlue),CVE-2017-0144,8.8
+192.0.2.30,Microsoft RDP Remote Code Execution (BlueKeep),CVE-2019-0708,9.8
+192.0.2.40,Microsoft Netlogon Elevation of Privilege (Zerologon),CVE-2020-1472,10.0
+192.0.2.20,SMB Signing Not Required,,5.3
